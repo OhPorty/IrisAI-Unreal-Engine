@@ -1,0 +1,17 @@
+{
+	"FileVersion": 3,
+	"Version": 1,
+	"VersionName": "0.1.0",
+	"FriendlyName": "Iris AI",
+	"Description": "Uses an Iris server for any dynamic system in a game: ask for text, a choice, or a filled-in struct. Not related to Unreal's Iris replication system.",
+	"Category": "AI",
+	"CreatedBy": "OhPorty",
+	"CreatedByURL": "https://github.com/OhPorty",
+	"DocsURL": "https://github.com/OhPorty/Iris-Engine",
+	"CanContainContent": false,
+	"IsBetaVersion": true,
+	"Installed": false,
+	"Modules": [
+		{ "Name": "IrisAI", "Type": "Runtime", "LoadingPhase": "Default" }
+	]
+}
